@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/gravitee-io/gravitee-policy-message-filtering/compare/2.0.0...2.0.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* clarify where the filter expression may come from ([3dac8c6](https://github.com/gravitee-io/gravitee-policy-message-filtering/commit/3dac8c61bc905557d4d85a6724fd43ebccf41b3e))
+
 # [2.0.0](https://github.com/gravitee-io/gravitee-policy-message-filtering/compare/1.2.0...2.0.0) (2026-09-23)
 
 
