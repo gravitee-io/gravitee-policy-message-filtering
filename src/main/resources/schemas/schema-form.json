@@ -5,7 +5,7 @@
     "properties": {
         "filter": {
             "title": "Filter condition",
-            "description": "The condition to apply to filter messages (supports EL). If the message matches the filtering condition, it is returned, otherwise it is filtered.",
+            "description": "The condition to apply to filter messages (supports EL). If the message matches the filtering condition, it is returned, otherwise it is filtered. The filter, written in the policy configuration or stored in an API property, must be one single expression that returns true or false. Data that an API consumer can write, subscription metadata included, must only be used as a value to compare with inside that expression.",
             "type": "string",
             "gioConfig": {
                 "el": true
